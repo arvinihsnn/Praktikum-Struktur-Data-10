@@ -1,1 +1,1 @@
-# Praktikum-Struktur-Data-10
+# Praktikum-Struktur-Data-Modul-10
