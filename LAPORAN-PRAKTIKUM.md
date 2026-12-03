@@ -693,7 +693,7 @@ void InOrder(address root) {
 }
 ```
 
-### main.cppp
+### main.cpp
 ```C++
 #include <iostream>
 #include "bstree.h"
